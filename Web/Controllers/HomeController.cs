@@ -33,6 +33,7 @@ namespace NTierTodoApp.Controllers
         public IActionResult DeleteTask(int id)
         {
             // TODO: ??????? ???? ??? ?????? ?? TaskService
+            taskService.DeleteTask(id);
             return RedirectToAction("Index");
         }
     }
